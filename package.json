@@ -1,0 +1,15 @@
+{
+  "name": "apple-notes-cli",
+  "version": "1.0.0",
+  "description": "CLI for Apple Notes integration",
+  "main": "cli.js",
+  "bin": {
+    "apple-notes": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Manual testing required\""
+  },
+  "keywords": ["apple", "notes", "cli", "macos"],
+  "author": "",
+  "license": "MIT"
+}
